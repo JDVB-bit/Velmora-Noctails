@@ -8,6 +8,7 @@ local testFiles = {
 	"../tests/Logic/Cooldown.test",
 	"../tests/Logic/Spells.test",
 	"../tests/Logic/RateLimiter.test",
+	"../tests/Logic/SpellRequestValidator.test",
 }
 
 for _, file in testFiles do
