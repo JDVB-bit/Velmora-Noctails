@@ -1,0 +1,9 @@
+build.rbxlx
+.rojo/
+Packages/
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+*.rbxl
+*.rbxlx
